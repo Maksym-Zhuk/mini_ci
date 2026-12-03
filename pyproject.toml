@@ -1,0 +1,13 @@
+[project]
+name = "mini-ci"
+version = "0.1.0"
+description = "Tiny CI runner: reads steps from a YAML pipeline and keeps a YAML run history"
+requires-python = ">=3.12"
+dependencies = ["pyyaml>=6"]
+
+[project.scripts]
+mini-ci = "mini_ci.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.8,<0.12"]
+build-backend = "uv_build"

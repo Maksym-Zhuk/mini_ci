@@ -1,0 +1,6 @@
+name: Project check
+steps:
+- name: Syntax check
+  run: python -m compileall -q src
+- name: Greeting
+  run: echo Hello from mini-CI
